@@ -45,7 +45,7 @@ $request = SignedRequest::fromRequestUri(
 $verifier->verify($request, Scope::CREATE_ORDER);   // başarısızsa UnauthorizedException
 ```
 
-İmza şöyle kuruluyor:
+İmza şöyle kurulur:
 
 ```
 hex HMAC-SHA256( salt . scope . uriPath . rawBody [. timestamp], secretKey )
