@@ -199,7 +199,7 @@ final class ProductMapper
 
             $row = [];
             if (isset($variation['id'])) {
-                $row['id'] = (int) $variation['id'];
+                $row['id'] = (string) $variation['id'];
             }
             if (isset($variation['sku'])) {
                 $row['sku'] = $variation['sku'];

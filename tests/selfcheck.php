@@ -396,6 +396,7 @@ $mapped = $mapper->map([
     ],
 ]);
 check('id becomes a string', $mapped['id'] === '10');
+check('variation id becomes a string', $mapped['variations'][0]['id'] === '11');
 check('name becomes title', $mapped['title'] === 'Tisort');
 check('prices are 2-decimal strings', $mapped['price'] === '118.00' && $mapped['salePrice'] === '99.50');
 check('tax breakdown is carried', $mapped['includedTax'] === true && $mapped['taxPrice'] === '18.00');
